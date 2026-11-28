@@ -1,0 +1,29 @@
+{
+  "name": "reliefpass",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "predev": "npm run compile",
+    "dev": "vite --host 127.0.0.1",
+    "prebuild": "npm run compile",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test test/contract.test.mjs",
+    "test:ui": "playwright test"
+  },
+  "dependencies": {
+    "ethers": "6.17.0",
+    "lucide": "0.468.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "ganache": "7.9.2",
+    "solc": "0.8.30",
+    "vite": "6.4.6"
+  }
+}
